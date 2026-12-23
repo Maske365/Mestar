@@ -1,2 +1,0 @@
-# Mestar
-Mestar Web service

@@ -1,16 +1,16 @@
 # Meštar
 
-- `site/` the website (plain HTML/CSS/JS, no build step)
+- The website files are at the top level (plain HTML/CSS/JS, no build step)
 - `database/schema.sql` tables, security rules, photo storage
 - `database/seed.sql` starter specialists; `database/specialists.csv` the same list for Excel/Sheets
 
-Preview now: open `site/index.html`. It shows the starter list; reviews need the database.
+Preview now: open `index.html`. It shows the starter list; reviews need the database.
 
 ## Publish (menus may be named slightly differently)
 1. supabase.com: create a project in an EU region.
 2. SQL Editor: run all of `schema.sql`, then all of `seed.sql`.
-3. Project Settings > API: copy the project URL and the **anon/publishable** key into `site/config.js`, plus your contact email. Never use the secret/service_role key.
-4. Netlify, Cloudflare Pages or similar: upload the `site` folder. Add your domain if you have one.
+3. Project Settings > API: copy the project URL and the **anon/publishable** key into `config.js`, plus your contact email. Never use the secret/service_role key.
+4. Netlify, Cloudflare Pages or similar: deploy this repository. Add your domain if you have one.
 5. Supabase > Authentication > URL Configuration: set Site URL to your web address and add `https://YOUR-DOMAIN/**` to Redirect URLs.
 6. Set up custom SMTP (for example Brevo or Resend) under Authentication. Supabase's built-in email is for testing only and allows very few messages, so real customers would not get their links.
 7. Make yourself admin: open `https://YOUR-DOMAIN/admin.html`, sign in once, then run in SQL Editor:
