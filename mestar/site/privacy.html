@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meštar – privatnost / privacy</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><a class="logo" href="./">Meštar<span>.</span></a></header>
+<main class="text">
+<p><strong>[NACRT / DRAFT: dopunite podatke o voditelju obrade i dajte na pravnu provjeru / add operator details and have it legally reviewed]</strong></p>
+<h2>Privatnost</h2>
+<p>Voditelj obrade: [ime / tvrtka, adresa, OIB]. Kontakt: <a class="mail"></a>.</p>
+<p>Objavljujemo poslovne kontakte koje su majstori sami javno objavili, uz poveznicu na izvor. Pravna osnova je legitimni interes da korisnici pronađu pružatelje usluga. Meštar može u svakom trenutku zatražiti ispravak ili uklanjanje.</p>
+<p>Od recenzenata obrađujemo e-mail adresu (nije javna), ime za prikaz, ocjenu, tekst i fotografiju. Podatke čuvamo dok je recenzija objavljena ili dok ne zatražite brisanje. Obrađivači: [Supabase, pružatelj e-pošte i hostinga]. Imate pravo na pristup, ispravak, brisanje i prigovor te pritužbu Agenciji za zaštitu osobnih podataka (AZOP).</p>
+<h2>Privacy</h2>
+<p>Operator: [name / company, address, tax ID]. Contact: <a class="mail"></a>.</p>
+<p>We list business contact details that tradespeople have published themselves, with a link to the source. The legal basis is legitimate interest in helping people find service providers. A listed business can ask for correction or removal at any time.</p>
+<p>For reviewers we process the email address (never shown), display name, rating, text and photo. We keep them while the review is published or until you ask for deletion. Processors: [Supabase, email and hosting providers]. You may request access, correction, deletion, object, or complain to the Croatian data protection agency (AZOP).</p>
+</main>
+<script src="config.js"></script>
+<script>document.querySelectorAll(".mail").forEach(a => { a.textContent = CONFIG.CONTACT_EMAIL; a.href = "mailto:" + CONFIG.CONTACT_EMAIL; });</script>
+</body></html>

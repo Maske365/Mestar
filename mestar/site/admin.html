@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Meštar – moderation</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><a class="logo" href="./">Meštar<span>.</span></a></header>
+<main><h2>Reviews waiting for approval</h2><div id="box"></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script><script src="common.js"></script>
+<script>
+(async () => {
+  const box = $("#box");
+  if (!db) return box.append("Fill in config.js first.");
+  const { data: { session } } = await db.auth.getSession();
+  if (!session) {
+    const input = el("input", { type: "email", required: true, placeholder: "Your admin email" }), msg = el("p");
+    return box.append(el("form", { onsubmit: async e => { e.preventDefault(); const { error } = await signIn(input.value); msg.textContent = error ? error.message : "Check your email."; } }, input, el("button", {}, "Sign in"), msg));
+  }
+  const { data: admin } = await db.rpc("is_admin");
+  if (!admin) return box.append("This account is not an administrator.");
+  const { data, error } = await db.from("reviews").select("id,specialist_id,reviewer_name,rating,comment,photo_path,created_at").eq("status", "pending").order("created_at");
+  if (error) return box.append(error.message);
+  if (!data.length) return box.append("Nothing to review.");
+  const { data: s } = await db.from("specialists").select("id,name").in("id", data.map(r => r.specialist_id));
+  for (const r of data) {
+    const img = el("img", { alt: "Work photo" }); photoUrl(r.photo_path).then(u => u && (img.src = u));
+    const card = el("article", { className: "review" }, el("h3", {}, s?.find(x => x.id === r.specialist_id)?.name || "?"),
+      el("p", {}, `${"★".repeat(r.rating)} by ${r.reviewer_name}`), el("p", {}, r.comment), img);
+    for (const [label, status] of [["Approve", "approved"], ["Reject", "rejected"]])
+      card.append(el("button", { onclick: async () => { const { error } = await db.from("reviews").update({ status }).eq("id", r.id); error ? alert(error.message) : card.remove(); } }, label));
+    box.append(card);
+  }
+})();
+</script></body></html>

@@ -1,0 +1,26 @@
+:root{--ink:#17202a;--muted:#5d6975;--bg:#f5f3ee;--card:#fff;--accent:#f2a900;--line:#e2ded5}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+header,main,footer{max-width:1080px;margin:auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.6rem;text-decoration:none;color:var(--ink)}.logo span{color:var(--accent)}
+a{color:#0b5f8a;overflow-wrap:anywhere}
+.hero{background:var(--ink);color:#fff;border-radius:16px;padding:28px}.hero h1{margin:0 0 4px;font-size:clamp(1.6rem,4vw,2.4rem)}
+.filters{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.filters input{grid-column:1/-1}
+input,select,textarea,button{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+button{background:var(--accent);border-color:var(--accent);font-weight:600;cursor:pointer;width:auto}button:disabled{opacity:.5}
+:focus-visible{outline:3px solid #0b5f8a;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;overflow-wrap:anywhere}
+article p{margin:4px 0}article h3{margin:0;font-size:1.05rem}article>button{margin-top:auto;align-self:flex-start}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.rating{white-space:nowrap;font-weight:700;color:#8a5d00}.rating.none{font-weight:400;color:var(--muted);font-size:.8rem}
+.tags span{display:inline-block;background:var(--bg);border-radius:20px;padding:2px 10px;margin:0 4px 4px 0;font-size:.85rem}
+.phone{font-size:1.15rem;font-weight:700}.src{font-size:.8rem;color:var(--muted)}
+.notice{background:#fff3cd;border-radius:10px;padding:10px 14px}
+.how,footer{color:var(--muted);margin-top:24px}.text{max-width:720px}
+dialog{width:min(560px,94vw);border:0;border-radius:16px;padding:20px}dialog::backdrop{background:#0008}
+.x{float:right;background:none;border:0;font-size:1.6rem;padding:0 8px}
+form{display:flex;flex-direction:column;gap:10px}.check{display:flex;gap:8px;align-items:flex-start}.check input{width:auto;margin-top:5px}
+img{max-width:100%;border-radius:10px}.review{border-bottom:1px solid var(--line);margin-bottom:12px;padding-bottom:12px}
+@media(max-width:700px){.filters{grid-template-columns:1fr 1fr}.hero{padding:18px}}

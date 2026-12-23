@@ -1,0 +1,45 @@
+﻿id,name,trades,city,county,phone,email,source_url,checked_on
+1,Vodo-kap,plumber,Sesvete,Grad Zagreb,099 422 0664,info@zovimajstora.hr,https://www.zovimajstora.hr/kontakt/,2026-12-23
+2,LTL Instalacije,plumber,Zagreb,Grad Zagreb,099 247 7471,info@ltl-instalacije.hr,https://ltl-instalacije.hr/kontakt/,2026-12-23
+3,Alpha Katić,plumber;hvac,Strmec,Zagrebačka,+385 99 2011 586,info@alphakatic.hr,https://alphakatic.hr/kontakt,2026-12-23
+4,"Vaš vodoinstalater, obrt (Ante Topić)",plumber,Zagreb,Grad Zagreb,091 933 60 93,info@vas-vodoinstalater.com,http://www.vas-vodoinstalater.com/kontakt/,2026-12-23
+5,Instalacije Topli Dom,plumber;hvac,Zagreb,Grad Zagreb,+385 99 579 4850,info@toplidom.hr,https://www.toplidom.hr/kontakt/,2026-12-23
+6,Vodoinstalater Osijek,plumber,Osijek,Osječko-baranjska,098 979 2755,vodoinstalaterosijek@gmail.com,https://vodoinstalaterosijek.hr/kontakt/,2026-12-23
+7,"Prva Faza, obrt za elektroinstalacije",electrician,Split,Splitsko-dalmatinska,092 122 9900,obrt.prva.faza@gmail.com,https://prvafazasplit.hr/,2026-12-23
+8,EBUR d.o.o.,electrician,Split,Splitsko-dalmatinska,+385 21 492 375,info@ebur.hr,https://ebur.hr/kontaktirajte-nas/,2026-12-23
+9,BASO,electrician;solar,Split,Splitsko-dalmatinska,091 528 3847,nenad.basic@baso.hr,https://baso.hr/elektroinstalacije/,2026-12-23
+10,Električar Split,electrician,Split,Splitsko-dalmatinska,095 3465 996,info@elektricarsplit.com,https://elektricarsplit.com/,2026-12-23
+11,"Laterna, obrt",electrician,Osijek,Osječko-baranjska,095 5537 883,info@laterna.hr,https://laterna.hr/,2026-12-23
+12,ELSys j.d.o.o.,electrician;solar,Osijek,Osječko-baranjska,+385 97 641 5915,info@elsysgroup.com,https://elsysgroup.com/impressum/,2026-12-23
+13,"FILST, stolarski obrt",carpenter,Zagreb,Grad Zagreb,091 5028 501,,https://filst.hr/,2026-12-23
+14,STOLAR d.o.o.,carpenter,Zagreb,Grad Zagreb,+385 1 6040 484,stolar@stolar.hr,https://www.stolar.hr/,2026-12-23
+15,Stolarija Pulig,carpenter;windows,Zagreb,Grad Zagreb,099 216 3018,,https://stolarijapulig.hr/,2026-12-23
+16,"JIH Wood, stolarski obrt",carpenter,Zagreb,Grad Zagreb,+385 99 754 68 68,info@jihwood.hr,https://jihwood.hr/,2026-12-23
+17,Stolarija Zagreb (Igor Čegir),carpenter,Zagreb,Grad Zagreb,092 2240 443,cegirstolarijazagreb@gmail.com,https://stolarija-zagreb.net/kontakt,2026-12-23
+18,"Stolarija MB, obrt",carpenter,Petrinja,Sisačko-moslavačka,098 830 712,marioblatancic1@gmail.com,https://stolarija-mb.hr/,2026-12-23
+19,TOP-ALP,windows,Lič,Primorsko-goranska,091 529 7500,top.alp.stolarija@gmail.com,https://www.top-alp.hr/,2026-12-23
+20,UNIPRO,windows,Rijeka,Primorsko-goranska,+385 91 5519 299,info@unipro-rijeka.hr,https://unipro-rijeka.hr/,2026-12-23
+21,Tecol,windows,Rijeka,Primorsko-goranska,051 213 612,tecol@ri.t-com.hr,https://www.tecol.hr/,2026-12-23
+22,Extral d.o.o.,windows,Kastav,Primorsko-goranska,098 700 301,,https://extral.hr/,2026-12-23
+23,SIM tvornica stolarije,windows,Osijek,Osječko-baranjska,+385 31 326 666,info@simtvornicastolarije.com,https://www.simtvornicastolarije.com/kontakt/,2026-12-23
+24,Soboslikarski obrt Babić,painter,Zagreb,Grad Zagreb,+385 98 620 481,info@obrt-babic.hr,https://obrt-babic.hr/,2026-12-23
+25,Obrt Galoić,painter,Zagreb,Grad Zagreb,091 177 4000,galoicobrt@gmail.com,https://obrt-galoic.com/,2026-12-23
+26,Obrt Petrović,painter,Zagreb,Grad Zagreb,091 585 6908,info@obrt-petrovic.hr,https://obrt-petrovic.hr/kontakt/,2026-12-23
+27,Interijeri Krasić d.o.o.,painter,Zagreb,Grad Zagreb,091 528 8779,,https://www.interijerikrasic.com/,2026-12-23
+28,FACRO d.o.o.,facade;painter,Osijek,Osječko-baranjska,+385 99 2084 410,info@facro.hr,https://facro.hr/en/contact/,2026-12-23
+29,DOM Keramika,tiler,Bibinje,Zadarska,+385 98 920 6854,domo.vuica@gmail.com,https://www.dom-keramika.hr/,2026-12-23
+30,Dejan keramika,tiler,Zadar,Zadarska,099 301 5760,info@dejankeramika.com,https://www.dejankeramika.com/,2026-12-23
+31,Zadar-Keramika (salon keramike),tiler,Zadar,Zadarska,099 222 4756,zadar-keramika@zd.t-com.hr,https://www.zadarkeramika.hr/,2026-12-23
+32,"AC Comfort, obrt",hvac,Split,Splitsko-dalmatinska,+385 97 755 2215,st.accomfort@gmail.com,https://accomfort.hr/,2026-12-23
+33,Servis Medić,hvac,Split,Splitsko-dalmatinska,091 111 1331,,https://servismedic.hr/,2026-12-23
+34,Klimatehnika d.o.o.,hvac,Split,Splitsko-dalmatinska,091 201 2465,prodaja@klimatehnika.hr,https://www.klimatehnika.hr/,2026-12-23
+35,Termo Održavanja Split,hvac;solar,Split,Splitsko-dalmatinska,021 246 666,,https://termo-odrzavanja.hr/poslovnice/split/,2026-12-23
+36,Klima Koncept d.o.o.,hvac,Split,Splitsko-dalmatinska,095 551 9358,,https://www.klimakoncept.hr/hr/usluge-usluge/10,2026-12-23
+37,Klima centar Periš,hvac,Split,Splitsko-dalmatinska,021 539 209,info@klimaperis.hr,https://klimaperis.hr/product-category/montaza-i-servis/,2026-12-23
+39,KROBI d.o.o.,roofer,Zagreb,Grad Zagreb,091 155 9995,krobidoo@gmail.com,https://krobi.hr/,2026-12-23
+40,Krov Mont,roofer,Zagreb,Grad Zagreb,095 746 6706,,https://krovmont.hr/,2026-12-23
+41,BRAVAR.hr (D.A.R.D. d.o.o.),locksmith,Pula,Istarska,098 254 195,dard@bravar.hr,http://www.bravar.hr/o-nama.html,2026-12-23
+42,"Silca, obrt",locksmith,Zagreb,Grad Zagreb,091 513 9579,,https://www.bravarzagreb.com/kontakt/,2026-12-23
+43,Bravar Perger,locksmith,Zagreb,Grad Zagreb,091 34 90 796,stjepanperger@gmail.com,https://www.bravar-perger.hr/kontakt-bravar/,2026-12-23
+44,Bravar Zagreb Rapa Nui,locksmith,Zagreb,Grad Zagreb,091 386 6943,info@zagreb-bravar.hr,https://zagreb-bravar.hr/kontakt/,2026-12-23
+45,SEZAME otvori se d.o.o.,locksmith,Zagreb,Grad Zagreb,098 820 107,123sezameotvorise@gmail.com,https://www.sezameotvorise.eu/,2026-12-23

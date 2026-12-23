@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meštar – pronađite majstora | find a tradesperson</title>
+<meta name="description" content="Pronađite majstora u Hrvatskoj: vodoinstalateri, električari, stolari, keramičari i drugi. Ocjene uz fotografiju radova.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a class="logo" href="./">Meštar<span>.</span></a><button id="lang" type="button"></button></header>
+<main>
+  <section class="hero">
+    <h1 data-t="title"></h1><p data-t="sub"></p>
+    <div class="filters">
+      <input id="q" type="search">
+      <select id="cat"></select><select id="county"></select><select id="city"></select>
+      <select id="sort"></select>
+    </div>
+  </section>
+  <p id="demo" class="notice" hidden data-t="demo"></p>
+  <p id="count" aria-live="polite"></p>
+  <div id="list" class="grid"></div>
+  <section class="how"><h2 data-t="howTitle"></h2><p data-t="how"></p></section>
+</main>
+<footer><a href="privacy.html" data-t="privacy"></a></footer>
+<dialog id="dlg"><button class="x" type="button" aria-label="Close">×</button><div id="dlgBody"></div></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script><script src="data.js"></script><script src="common.js"></script><script src="app.js"></script>
+</body></html>
